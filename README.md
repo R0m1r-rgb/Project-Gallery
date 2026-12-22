@@ -27,8 +27,4 @@ A Next.js and React web application showcasing my coding journey, completed proj
 - **Next.js** & **React**
 - **CSS** (`globals.css` / page-scoped styles)
 
-## Getting Started
 
-1. Install dependencies:
-   ```bash
-   npm install
