@@ -1,6 +1,6 @@
 # Project Gallery
 
-A **Next.js** and **React** web application showcasing my coding journey, completed projects, and upcoming builds across three pages.
+A **Next.js** and **React** **web application** showcasing my coding journey, completed projects, and upcoming builds across three pages.
 
 ## Live Demo
 [Project Gallery on Render](https://project-gallery-8xa8.onrender.com/)
